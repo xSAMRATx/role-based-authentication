@@ -31,6 +31,10 @@ composer install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate --seed
+npm install
+npm run build
+php artisan serve
+```
 
 🧪 Dummy Credentials
 
@@ -47,3 +51,12 @@ Password: 123456
 Employee:
 Email: employee@gmail.com
 Password: 123456
+
+> Demo accounts are for local testing only. Change or remove the seeded
+> passwords before any real deployment.
+
+## Tests
+
+```bash
+php artisan test
+```
