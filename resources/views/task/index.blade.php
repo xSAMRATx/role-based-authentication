@@ -36,7 +36,7 @@
                         <td class="p-2 border">{{ $tasks->firstItem() + $index }}</td>
                         <td class="p-2 border">{{ $task->title }}</td>
                         <td class="p-2 border">{{ $task->assignedTo->name ?? '' }}</td>
-                        <td class="p-2 border">{{ $task->due_date->format('d M Y') }}
+                        <td class="p-2 border">{{ $task->due_date?->format('d M Y') ?? '—' }}
 </td>
                         <td class="p-2 border space-x-2 text-center">
                             @if (Auth::user()->hasPermission('edit_task'))
