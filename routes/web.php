@@ -15,7 +15,7 @@ Route::get('/welcome', function () {
 // default routes
 Route::get('/', function () {
     if (Auth::check()) {
-        $role = Auth::user()->role->first()->name;
+        $role = Auth::user()->role?->name;
         return match ($role) {
             'admin' => redirect()->route('dashboard.admin'),
             'hr manager' => redirect()->route('dashboard.hr'),

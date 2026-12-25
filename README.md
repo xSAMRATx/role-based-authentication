@@ -60,3 +60,10 @@ Password: 123456
 ```bash
 php artisan test
 ```
+
+Feature tests cover registration, login/logout, role dashboards, role
+middleware (admin / HR manager / employee), employee and task management,
+and that employees only see their own tasks.
+
+CI is prepared in `docs/github-actions/` — see that folder's README to
+activate GitHub Actions (tests + frontend build on push / pull request).

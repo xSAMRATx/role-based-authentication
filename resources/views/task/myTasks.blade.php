@@ -36,7 +36,7 @@
                     <tr id="row-{{ $task->id }}" class="hover:bg-gray-50">
                         <td class="p-2 border">{{ $tasks->firstItem() + $index }}</td>
                         <td class="p-2 border">{{ $task->title ?? '' }}</td>
-                        <td class="p-2 border text-center">{{ $task->due_date->format('d M Y') ?? '' }}
+                        <td class="p-2 border text-center">{{ $task->due_date?->format('d M Y') ?? '—' }}
                         <td class="p-2 border text-center"><span
                                 class="px-2 py-1 rounded text-sm font-medium {{ $statusColors[$task->status] ?? 'bg-gray-200 text-gray-800' }}">
                                 {{ ucfirst(str_replace('_', ' ', $task->status)) }}
